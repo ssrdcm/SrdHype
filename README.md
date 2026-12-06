@@ -5,7 +5,7 @@
 <h1 align="center">SrdHype</h1>
 
 <p align="center">
-  <strong>Windows için Sıfır Yankılı (Zero-Echo) Sistem Geneli Ses Yükseltici</strong><br/>
+  <strong>Windows için Sistem Geneli Ses Yükseltici</strong><br/>
   %100'den %600'e (+15.6 dB) kadar gerçek zamanlı ses güçlendirme, yumuşak sınırlayıcı (Soft Limiter) ve Bass Boost.
 </p>
 
@@ -22,8 +22,6 @@
 
 **SrdHype**, Windows'un yerleşik `%100` ses sınırını aşmak için geliştirilmiş hafif, tamamen çevrimdışı çalışan ve harici hiçbir üçüncü parti kütüphane gerektirmeyen bir masaüstü ses yükselticisidir.
 
-Klasik loopback tabanlı ses yükselticilerde sıkça yaşanan **çift ses / yankı (echo)** problemini çözmek için **Zero-Echo Single-Stream** motorunu kullanır:
-
 1. **WASAPI Process Loopback (`VAD\Process_Loopback`)**: Kendi ses akışını hariç tutarak sistemdeki diğer tüm uygulamaların sesini 32-bit float formatında düşük gecikmeyle yakalar.
 2. **-60 dB Akıllı Oturum Kısma (Session Ducking)**: Güçlendirme aktifken kaynak uygulamaların doğrudan hoparlöre giden kuru (dry) akışını `-60 dB` (`0.001x`) seviyesine indirir ve 32-bit kayan noktalı DSP hattında `1000x` telafi ederek hoparlörden **yalnızca tek ve temiz bir akışın** çıkmasını sağlar.
 3. **Gerçek Zamanlı DSP**:
@@ -36,7 +34,6 @@ Klasik loopback tabanlı ses yükselticilerde sıkça yaşanan **çift ses / yan
 ## Özellikler
 
 - **%600'e Kadar Ses Artırma:** Kaydırıcı veya hızlı ön ayar butonları (`100%`, `200%`, `300%`, `450%`, `600%`) ile anında kontrol.
-- **Sıfır Yankı (Zero-Echo):** MMCSS `"Pro Audio"` gerçek zamanlı iş parçacığı önceliği ve akıllı oturum kısma ile gecikmesiz, yankısız ses.
 - **Canlı Tepe Seviye Göstergesi (Peak Meter):** Çıkış ses seviyesini gerçek zamanlı izleyin.
 - **Çıkış Cihazı Seçimi:** Kulaklık, hoparlör veya harici DAC cihazları arasında anında geçiş yapın.
 - **Sistem Tepsisi (Tray) Desteği:** Pencere kapatıldığında arka planda sessizce çalışmaya devam eder; sağ tık menüsünden hızlı seviye değiştirilebilir ve `--minimized` argümanıyla simge durumunda başlatılabilir.
