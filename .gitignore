@@ -1,0 +1,25 @@
+# Derleme çıktıları (GitHub Releases üzerinden paylaşılmalıdır)
+*.exe
+*.dll
+*.lib
+*.pdb
+*.exp
+*.obj
+*.o
+
+# Geçici derleme ve IDE klasörleri
+bin/
+obj/
+target/
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Sistem ve çalışma zamanı dosyaları
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.log
+settings.cfg
+control.bin
